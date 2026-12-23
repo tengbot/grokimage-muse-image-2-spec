@@ -1,0 +1,23 @@
+{
+  "tool": "Muse Image 2 AI Generator & Multi-Photo Studio | GrokImage",
+  "url": "https://grokimage.org/muse-image-2",
+  "free_preview": "1/day preview (0 cr, no sign-in)",
+  "muse_image_2_cost_credits": 4,
+  "approx_cost_per_image": "$0.40",
+  "max_reference_photos": 4,
+  "reference_formats": [
+    "JPG",
+    "PNG",
+    "WebP"
+  ],
+  "reference_retention": "Auto-deleted in 24h",
+  "aspect_ratios": [
+    "1:1",
+    "16:9",
+    "9:16",
+    "4:3",
+    "3:4"
+  ],
+  "max_prompt_chars": 4000,
+  "starter_pack": "$9.90 one-time (100 credits, guest OK)"
+}
